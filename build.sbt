@@ -1,4 +1,4 @@
-def sbt1 = "1.12.13"
+def sbt1 = "1.13.1"
 organization := "io.github.gitbucket"
 name := "sbt-gitbucket-plugin"
 version := "1.7.0"
